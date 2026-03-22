@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Data files
+*.csv
+*.npy
+*.gz
+*.ubyte
+
+# Generated models
+*.pkl
+*.pth
+*.pt
+
+# Generated images and plots
+*.png
+*.jpg
+*.jpeg
+
+# Generated logs and results
+*.log
+*.json
+*.txt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
